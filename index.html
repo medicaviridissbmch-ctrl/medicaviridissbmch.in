@@ -48,10 +48,15 @@ h3{font-size:23px;margin:18px 0 12px}
 .badge{display:inline-block;background:#eee1bd;border-radius:20px;padding:8px 12px;font-size:12px;font-weight:bold}
 .muted{color:var(--muted)}
 .event-logo{height:160px;width:100%;object-fit:contain;margin-top:20px}
-.team{grid-template-columns:repeat(3,1fr)}
-.initials{width:56px;height:56px;border-radius:50%;background:#ede0b9;border:1px solid var(--gold);display:grid;place-items:center;font-weight:bold}
-.team h3{font-size:19px}
-.team p{font-size:14px}
+.team{grid-template-columns:repeat(2,1fr);gap:24px}
+.team .card{padding:0;overflow:hidden;display:flex;flex-direction:column}
+.team-photo{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:var(--deep);border-bottom:1px solid var(--gold)}
+.team-info{padding:20px 24px}
+.team h3{font-size:20px;margin:0 0 6px}
+.team p{font-size:14px;margin:0}
+.team .card.name-only{justify-content:center;align-items:center;text-align:center;min-height:140px;padding:32px 24px;background:linear-gradient(135deg,#fffdf6,#f4ebd4)}
+.team .card.name-only h3{font-size:24px}
+@media (max-width:760px){.team{grid-template-columns:1fr}}
 .join{background:var(--green);color:var(--ivory)}
 .join p{max-width:740px}
 .join a{overflow-wrap:anywhere}
@@ -176,12 +181,30 @@ input[type=checkbox],input[type=radio]{accent-color:var(--emerald);width:18px;he
     <span class="eyebrow">Members + Team</span>
     <h2>Medica Viridis Core Committee</h2>
     <div class="grid team">
-      <article class="card"><div class="initials">SE</div><h3>Ms. Sri Ritthvika E.</h3><p class="muted">Executive Advisor &amp; Outreach Coordinator</p></article>
-      <article class="card"><div class="initials">JA</div><h3>Mr. J. Infant Arockia Ajoe</h3><p class="muted">President</p></article>
-      <article class="card"><div class="initials">NR</div><h3>Mr. Nitheshwar R.</h3><p class="muted">Vice President</p></article>
-      <article class="card"><div class="initials">TB</div><h3>Tathagat Kingshuk Bhutia</h3><p class="muted">Secretary</p></article>
-      <article class="card"><div class="initials">RU</div><h3>Rishitha U.</h3><p class="muted">Joint Secretary</p></article>
-      <article class="card"><div class="initials">HK</div><h3>Haresh Kumar R.</h3><p class="muted">Treasurer</p></article>
+      <article class="card">
+        <img class="team-photo" src="images/executive-advisor.webp" alt="Ms. Sri Ritthvika E., Executive Advisor &amp; Outreach Coordinator" loading="lazy" decoding="async">
+        <div class="team-info"><h3>Ms. Sri Ritthvika E.</h3><p class="muted">Executive Advisor &amp; Outreach Coordinator</p></div>
+      </article>
+      <article class="card">
+        <img class="team-photo" src="images/president.webp" alt="Mr. J. Infant Arockia Ajoe, President" loading="lazy" decoding="async">
+        <div class="team-info"><h3>Mr. J. Infant Arockia Ajoe</h3><p class="muted">President</p></div>
+      </article>
+      <article class="card">
+        <img class="team-photo" src="images/vice-president.webp" alt="Mr. Nitheshwar R., Vice President" loading="lazy" decoding="async">
+        <div class="team-info"><h3>Mr. Nitheshwar R.</h3><p class="muted">Vice President</p></div>
+      </article>
+      <article class="card">
+        <img class="team-photo" src="images/secretary.webp" alt="Tathagat Kingshuk Bhutia, Secretary" loading="lazy" decoding="async">
+        <div class="team-info"><h3>Tathagat Kingshuk Bhutia</h3><p class="muted">Secretary</p></div>
+      </article>
+      <article class="card">
+        <img class="team-photo" src="images/treasurer.webp" alt="Haresh Kumar R., Treasurer" loading="lazy" decoding="async">
+        <div class="team-info"><h3>Haresh Kumar R.</h3><p class="muted">Treasurer</p></div>
+      </article>
+      <article class="card name-only">
+        <h3>Rishitha U.</h3>
+        <p class="muted">Joint Secretary</p>
+      </article>
     </div>
   </div>
 </section>

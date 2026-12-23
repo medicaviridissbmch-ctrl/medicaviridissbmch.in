@@ -114,7 +114,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--emerald);width:18px;he
       <div class="tagline">Future doctors for a greener campus.</div>
       <p>Medica Viridis brings MBBS students together to explore how the environment shapes health, starting on our own campus. Members plant and care for greenery, explore environmental questions through research, and share what they learn through presentations and awareness campaigns. There’s a place for students who enjoy gardening, writing, photography, or organising events.</p>
       <div class="actions">
-        <button class="button" data-open>Start Application</button>
+        <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfp-Yr4V87wbCU2Z7w1pgaaTu51yozCDC6T4xM_QjXBJKbyGQ/viewform" target="_blank" rel="noopener">Start Application</a>
         <a class="button outline" href="#events">Explore Events</a>
       </div>
       <div class="chips">
@@ -188,7 +188,7 @@ input[type=checkbox],input[type=radio]{accent-color:var(--emerald);width:18px;he
     <h2>Join Medica Viridis</h2>
     <p>Are you part of the 2026 MBBS junior batch at Sree Balaji Medical College and Hospital? Join us in gardening, environmental research, documentation, social media, or awareness campaigns. Complete the membership application to contact the club team.</p>
     <div class="actions">
-      <button class="button" data-open>Start Application</button>
+      <a class="button" href="https://docs.google.com/forms/d/e/1FAIpQLSfp-Yr4V87wbCU2Z7w1pgaaTu51yozCDC6T4xM_QjXBJKbyGQ/viewform" target="_blank" rel="noopener">Start Application</a>
       <a class="button outline" href="mailto:medicaviridissbmch@gmail.com">medicaviridissbmch@gmail.com</a>
     </div>
   </div>
@@ -314,10 +314,9 @@ input[type=checkbox],input[type=radio]{accent-color:var(--emerald);width:18px;he
 </div>
 
 <script>
-// Google Form link goes here once it is created, e.g.
-// const FORM_URL = "https://docs.google.com/forms/d/e/......./viewform";
-// Until it is set, "Start Application" opens the on-page form below.
-const FORM_URL = "";
+// Google Form link — "Start Application" opens this in a new tab.
+// The on-page form below stays as a fallback only if this is ever emptied.
+const FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSfp-Yr4V87wbCU2Z7w1pgaaTu51yozCDC6T4xM_QjXBJKbyGQ/viewform";
 const CLUB_EMAIL = "medicaviridissbmch@gmail.com";
 
 const dialog = document.getElementById("application");
@@ -338,12 +337,6 @@ const today = new Date();
 document.getElementById("dob").max =
   `${today.getFullYear()}-${String(today.getMonth()+1).padStart(2,"0")}-${String(today.getDate()).padStart(2,"0")}`;
 
-document.querySelectorAll("[data-open]").forEach(button => {
-  button.addEventListener("click", () => {
-    if (FORM_URL) window.open(FORM_URL, "_blank");
-    else dialog.showModal();
-  });
-});
 document.getElementById("close-dialog").onclick = () => dialog.close();
 document.getElementById("cancel").onclick = () => dialog.close();
 
